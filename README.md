@@ -5,8 +5,18 @@ Diese Sammlung enthält **nur die Übungsaufgaben und Lösungen** aus dem Buch
 zum Üben ohne den Fließtext. Das vollständige Buch und die IDE **GALedit** gibt es
 separat.
 
-Jede Datei enthält die Aufgaben eines Kapitels samt **Lösungen** am Ende des
-Abschnitts. Löse erst selbst, dann vergleiche.
+Jede Datei enthält die Aufgaben eines Kapitels samt **Lösungen** als aufklappbaren
+`<details>`-Block. Löse erst selbst, dann klappe die Lösung auf.
+
+## Werkzeug: GALedit
+
+Die Übungen arbeiten mit **GALedit**. Die IDE gibt es als:
+
+- **VS-Code-Erweiterung** (`galedit-*.vsix`) — die komplette Oberfläche als Panel
+  in Visual Studio Code.
+- **Desktop-App** (Electron bzw. native C++/Qt-Variante).
+
+Beides liegt im Hauptprojekt **[hintermayr/galedit](https://github.com/hintermayr/galedit)**.
 
 ## Deutsch
 
